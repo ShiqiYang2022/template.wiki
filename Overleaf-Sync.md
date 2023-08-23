@@ -1,5 +1,3 @@
-Certainly, I'll provide you with a sample structure for the GitHub Wiki page based on the information you've shared. You can use this as a template and expand upon it as needed.
-
 ## Overleaf-GitHub Synchronization Guide
 
 This guide outlines the process of synchronizing Overleaf with GitHub for development and collaboration on LaTeX documents. The aim is to enable seamless two-way synchronization between your original repository and a secondary "Overleaf-Sync" repository, mirroring a specific development branch.
