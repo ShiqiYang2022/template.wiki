@@ -1,6 +1,7 @@
 ## Overleaf-GitHub Synchronization Guide
 
-This guide outlines the process of synchronizing Overleaf with GitHub for development and collaboration on LaTeX documents. The aim is to enable seamless two-way synchronization between your original repository and a secondary "Overleaf-Sync" repository, mirroring a specific development branch.
+This guide outlines a streamlined process for synchronizing your GitHub development branch with Overleaf, allowing you to collaborate on `.tex` documents seamlessly. The primary objective is to enable a smooth two-way synchronization between your development branch in GitHub and your Overleaf project, without the need for maintaining multiple repositories.
+
 
 ### Proposed Approach
 
