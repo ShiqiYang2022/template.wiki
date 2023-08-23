@@ -2,7 +2,7 @@ This guide outlines a streamlined process for synchronizing the GitHub developme
 
 ### Approach
 
-1. Open a new private repository on your github account, and named it as `<project_name>_<issue_id>_sync`. 
+1. Create a new private repository on your github account, and named it as `<project_name>_<issue_id>_sync`. 
 
 2. Clone the development branch `<issue_branch_name>` to repository `<project_name>_<issue_id>`(so it becomes a `master` branch).
 
@@ -12,11 +12,16 @@ This guide outlines a streamlined process for synchronizing the GitHub developme
 
 ### Step-by-Step Instructions
 
-#### 1. Open a new private repository
+#### 1. Create a new private repository
 
-1. Fork the original repository's development branch to create an "Overleaf-Sync" repository.
+Log in your personal account, click on the "+" sign at the top right corner of the page. From the dropdown menu, select "New repository." You'll be taken to the "Create a new repository" page. Fill in the following details:
 
-2. Import the "Overleaf-Sync" repository to Overleaf.
+* Repository Name: Choose the name `<project_name>_<issue_id>_sync` for your repository. 
+* Visibility: Choose "Private." This will ensure that only you can access the repository's content.
+* Initialize this repository with: Leave this option unchecked. We want to create a blank repository without any initial files.
+* Add a License: Since we're creating a blank repository, you won't be adding any code initially. You can skip this step by scrolling down.
+
+Once you've filled in the necessary details, click the "Create repository" button at the bottom of the page.
 
 #### 2. GitHub Actions Workflow in Original Repository
 
