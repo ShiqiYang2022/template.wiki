@@ -1,39 +1,18 @@
-This guide outlines a streamlined process for synchronizing the GitHub development branch with Overleaf, allowing you to collaborate on `.tex` documents seamlessly. 
+This guide outlines a streamlined process for synchronizing the GitHub development branch with Overleaf, allowing you to collaborate on `.tex` documents seamlessly. The approach is as follows:
 
-### Proposed Approach
+### Approach
 
-We will investigate the following approach for achieving Overleaf-GitHub synchronization with a focus on enabling synchronization for development branches.
+1. Open a new private repository on your github account, and named it as `<project_name>_<issue_id>_sync`. 
 
-#### Approach (1): Fork and Sync
+2. Clone the development branch `<issue_branch_name>` to repository `<project_name>_<issue_id>`(so it becomes a `master` branch).
 
-1. **Fork a Repository:** Fork the original repository's development branch to create a parallel "Overleaf-Sync" repository.
+3. Pull the `master` branch in `<project_name>_<issue_id>_sync` repo into overleaf, make edits and push back to that `master` branch.
 
-2. **Overleaf Setup:** Import the "Overleaf-Sync" repository to Overleaf and make edits as needed.
+4. Merge the `master` branch in repository `<project_name>_<issue_id>` back to development branch `<issue_branch_name>`.
 
-3. **GitHub Actions Workflow:** Configure a GitHub Actions workflow in the original repository to automatically push changes from the development branch to the corresponding branch in the "Overleaf-Sync" repository.
+### Step-by-Step Instructions
 
-4. **Sync Edits from Overleaf:** Set up a GitHub Actions workflow in the "Overleaf-Sync" repository to push updates back to the development branch in the original repository.
-
-5. **Ensure Git Configuration:** Properly configure your workflows to use the `GITHUB_TOKEN` to avoid permission issues and ensure secure synchronization.
-
-### Pros and Cons
-
-#### Pros
-
-- Offers a parallel "Overleaf-Sync" repository for editing LaTeX documents on Overleaf.
-- Facilitates seamless two-way synchronization between the original repository and Overleaf.
-- Enables collaboration on development branches directly through Overleaf.
-- Automates synchronization using GitHub Actions workflows.
-
-#### Cons
-
-- Initial setup and workflow configuration may require technical knowledge.
-- Careful handling of Git configuration and permissions is necessary for safe synchronization.
-- Overleaf's collaboration features might differ slightly from traditional Git workflows.
-
-### Step-by-Step Implementation
-
-#### 1. Fork and Setup
+#### 1. Open a new private repository
 
 1. Fork the original repository's development branch to create an "Overleaf-Sync" repository.
 
@@ -72,7 +51,3 @@ We will investigate the following approach for achieving Overleaf-GitHub synchro
 Implementing Overleaf-GitHub synchronization can greatly streamline your LaTeX document collaboration process. By leveraging GitHub Actions and proper configuration, you can achieve seamless two-way synchronization while working with development branches on both platforms.
 
 *Note: This guide is a proposal based on discussions and considerations. Actual implementation may vary based on your team's requirements and preferences.*
-
----
-
-Feel free to expand upon this template and tailor it to your specific needs. Add any additional sections, details, or troubleshooting steps that would be relevant for your team.
