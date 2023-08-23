@@ -1,5 +1,4 @@
-This guide outlines a streamlined process for synchronizing your GitHub development branch with Overleaf, allowing you to collaborate on `.tex` documents seamlessly. The primary objective is to enable a smooth two-way synchronization between your development branch in GitHub and your Overleaf project, without the need for maintaining multiple repositories.
-
+This guide outlines a streamlined process for synchronizing the GitHub development branch with Overleaf, allowing you to collaborate on `.tex` documents seamlessly. 
 
 ### Proposed Approach
 
