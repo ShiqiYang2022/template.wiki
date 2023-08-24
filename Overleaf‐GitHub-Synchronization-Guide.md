@@ -72,10 +72,12 @@ Switch back to the development branch of the original repository.
    ```bash
    git merge temp_<issue_id>
    ```
-   Resolve any merge conflicts if they arise during the merge process. Once the merge is complete, push the changes to the `development` branch of the original repository on GitHub.
+   Once the merge is complete, push the changes to the `development` branch of the original repository on GitHub.
    ```bash
    git push origin <issue_branch_name>
    ```
+
+merge conflict
 
 token
 
