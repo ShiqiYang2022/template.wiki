@@ -47,23 +47,23 @@ Go to the [Overleaf Website](https://www.overleaf.com/) and log in to your accou
 * Edit in Overleaf:  
 Once the import is complete, you'll see the files and you can make edits directly in the Overleaf editor. As you make edits, Overleaf will automatically save your changes. You can preview your changes by clicking the "Recompile" button or the "Preview" button in Overleaf.
 
-* Commit and push Changes Back to GitHub:  
+* Commit and push changes back to GitHub:  
 After you've made your edits and are satisfied with the changes, go back to the "Menu" and click on "GitHub Sync." Select "Push Overleaf Changes to GitHub." Overleaf will create a commit with your changes and push it to the new mirror repository of development branch. Then you can view Changes on GitHub:
 
 
 #### 4. Merge the master branch in the mirror repository back to the development branch.
 
-* Fetch the Remote Branch:  
+* Fetch the remote branch:  
 In your terminal, navigate to the directory of your local repository (the original repository). Fetch the the `master` branch from the `<remote_repo_name>` remote mirror repository.
    ```bash
    git fetch <remote_repo_name> <issue_branch_name>
    ```
-* Create and Switch to a New Local Branch:  
+* Create and switch to a new local temporary branch:  
 Create a new local branch named `temp_<issue_id>` that will temporarily hold the changes from the fetched remote branch.
    ```bash
    git checkout -b temp_<issue_id> <remote_repo_name>/<issue_branch_name>
    ```
-* Merge the Changes into the Development Branch:  
+* Merge the changes into the development branch and push it to github:  
 Switch back to the development branch of the original repository.
    ```bash
    git checkout <issue_branch_name>
@@ -72,10 +72,7 @@ Switch back to the development branch of the original repository.
    ```bash
    git merge temp_<issue_id>
    ```
-   Resolve any merge conflicts if they arise during the merge process.
-
-* Push the Changes to the Original Repository:  
-Once the merge is complete, push the changes to the `development` branch of the original repository on GitHub.
+   Resolve any merge conflicts if they arise during the merge process. Once the merge is complete, push the changes to the `development` branch of the original repository on GitHub.
    ```bash
    git push origin <issue_branch_name>
    ```
@@ -87,16 +84,8 @@ Once the merge is complete, push the changes to the `development` branch of the 
 By following these steps, you'll successfully merge the changes from the `master` branch of the new mirror repository (`template_overleaf_sync_new`) back into the `development` branch of the original repository. Be sure to replace placeholders with actual branch and repository names. Also, remember to resolve any merge conflicts that might arise during the merge process.
 
 
-* **Permissions:** Ensure that appropriate repository permissions and access tokens are used in your GitHub Actions workflows.
+token
 
-* **Workflow Customization:** You can customize the workflows to match your specific repository structure and branch naming conventions.
+collaboration
 
-* **Testing:** Before implementing these workflows in your main repositories, consider testing them in a separate test repository to ensure they work as intended.
-
-* **Documentation:** Keep your team informed about the synchronization process and provide clear documentation for using the proposed workflows.
-
-### Conclusion
-
-Implementing Overleaf-GitHub synchronization can greatly streamline your LaTeX document collaboration process. By leveraging GitHub Actions and proper configuration, you can achieve seamless two-way synchronization while working with development branches on both platforms.
-
-*Note: This guide is a proposal based on discussions and considerations. Actual implementation may vary based on your team's requirements and preferences.*
+actions
