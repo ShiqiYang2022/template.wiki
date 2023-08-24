@@ -81,7 +81,7 @@ Switch back to the development branch of the original repository.
 
 We can use GitHub Actions workflow automates syncing between a development branch and a mirror repository([Step 2](https://github.com/ShiqiYang2022/template/wiki/Overleaf%E2%80%90GitHub-Synchronization-Guide#2-clone-the-development-branch-to-the-new-mirror-repository) and [Step 4](https://github.com/ShiqiYang2022/template/wiki/Overleaf%E2%80%90GitHub-Synchronization-Guide#4-merge-the-master-branch-in-the-mirror-repository-back-to-the-development-branch) above). It triggers on pushes to specified branches, copies changes to the mirror repository, and merges changes back into the original dev branch. This ensures both repositories stay in sync, simplifying the syncronization process.
 
-#### For Step 2: Clone Development Branch to New Mirror Repository
+#### For [Step 2](https://github.com/ShiqiYang2022/template/wiki/Overleaf%E2%80%90GitHub-Synchronization-Guide#2-clone-the-development-branch-to-the-new-mirror-repository): Clone Development Branch to New Mirror Repository
 You can set up a GitHub Actions workflow in your original repository. When a new commit is made to the development branch (e.g., <issue_branch_name>), this workflow will automatically push the branch to a new mirror repository (e.g., <project_name>_<issue_id>_sync).
 
 
@@ -106,7 +106,7 @@ jobs:
         git push mirror <issue_branch_name>
 ```
 
-#### For Step 4: Merge the Main Branch of the Mirror Repository Back to the Development Branch
+#### For [Step 4](https://github.com/ShiqiYang2022/template/wiki/Overleaf%E2%80%90GitHub-Synchronization-Guide#4-merge-the-master-branch-in-the-mirror-repository-back-to-the-development-branch): Merge the Main Branch of the Mirror Repository Back to the Development Branch
 
 You can also set up a GitHub Actions workflow in the mirror repository. When a new commit is made to the main branch, it will automatically merge these changes into the development branch of the original repository.
 
