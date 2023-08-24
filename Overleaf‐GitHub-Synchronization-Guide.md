@@ -4,11 +4,11 @@ This guide outlines a streamlined process for synchronizing the GitHub developme
 
 1. Create a new private repository on your github account, and named it as `<project_name>_<issue_id>_sync`. 
 
-2. Clone the development branch `<issue_branch_name>` to repository `<project_name>_<issue_id>`(so it becomes a `master` branch).
+2. Clone the development branch `<issue_branch_name>` to repository `<project_name>_<issue_id>_sync`(so it becomes a `master` branch).
 
 3. Pull the `master` branch in `<project_name>_<issue_id>_sync` repo into overleaf, make edits and push back to that `master` branch.
 
-4. Merge the `master` branch in repository `<project_name>_<issue_id>` back to development branch `<issue_branch_name>`.
+4. Merge the `master` branch in repository `<project_name>_<issue_id>_sync` back to development branch `<issue_branch_name>`.
 
 ### Step-by-Step Instructions
 
@@ -19,19 +19,22 @@ Log in your personal account, click on the "+" sign at the top right corner of t
 * Repository Name: Choose the name `<project_name>_<issue_id>_sync` for your repository. 
 * Visibility: Choose "Private." This will ensure that only you can access the repository's content.
 * Initialize this repository with: Leave this option unchecked. We want to create a blank repository without any initial files.
+* Add .gitignore: You can skip this step by scrolling down.
 * Add a License: Since we're creating a blank repository, you won't be adding any code initially. You can skip this step by scrolling down.
 
 Once you've filled in the necessary details, click the "Create repository" button at the bottom of the page.
 
 #### 2. GitHub Actions Workflow in Original Repository
 
-1. Create a `.github/workflows` directory in the original repository.
+* First switch to the branch you want to sync with: 
 
-2. Inside this directory, create a workflow configuration YAML file (e.g., `sync-to-overleaf.yml`).
+`git checkout <issue_branch_name>`
+* Add `<project_name>_<issue_id>_sync` as a new remote repository in local repository: 
 
-3. Configure the workflow to trigger on pushes to the development branch.
+`git remote add <remote_sync_repo> https://github.com/<your_username>/<project_name>_<issue_id>_sync`
+* Push the branch to `template_overleaf_sync`: 
 
-4. Use the GitHub Actions job to automate pushing changes to the "Overleaf-Sync" repository.
+`git push <remote_sync_repo> <issue_branch_name>`
 
 #### 3. Syncing Edits from Overleaf
 
