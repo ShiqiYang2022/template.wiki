@@ -77,13 +77,6 @@ Switch back to the development branch of the original repository.
    git push origin <issue_branch_name>
    ```
 
-5. **View the Changes:**
-
-   Visit the GitHub page of the `development` branch of the original repository to see the merged commit.
-
-By following these steps, you'll successfully merge the changes from the `master` branch of the new mirror repository (`template_overleaf_sync_new`) back into the `development` branch of the original repository. Be sure to replace placeholders with actual branch and repository names. Also, remember to resolve any merge conflicts that might arise during the merge process.
-
-
 token
 
 collaboration
