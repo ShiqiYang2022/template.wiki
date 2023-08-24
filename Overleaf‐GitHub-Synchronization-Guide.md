@@ -31,10 +31,10 @@ Once you've filled in the necessary details, click the "Create repository" butto
 `git checkout <issue_branch_name>`
 * Add `<project_name>_<issue_id>_sync` as a new remote repository in local repository: 
 
-`git remote add <remote_sync_repo> https://github.com/<your_username>/<project_name>_<issue_id>_sync`
+`git remote add <remote_repo_name> https://github.com/<your_username>/<project_name>_<issue_id>_sync`
 * Push the branch to `template_overleaf_sync`: 
 
-`git push <remote_sync_repo> <issue_branch_name>`
+`git push <remote_repo_name> <issue_branch_name>`
 
 #### 3. Syncing Edits from Overleaf
 
@@ -46,13 +46,13 @@ Once you've filled in the necessary details, click the "Create repository" butto
 
 ### Considerations and Notes
 
-- **Permissions:** Ensure that appropriate repository permissions and access tokens are used in your GitHub Actions workflows.
+* **Permissions:** Ensure that appropriate repository permissions and access tokens are used in your GitHub Actions workflows.
 
-- **Workflow Customization:** You can customize the workflows to match your specific repository structure and branch naming conventions.
+* **Workflow Customization:** You can customize the workflows to match your specific repository structure and branch naming conventions.
 
-- **Testing:** Before implementing these workflows in your main repositories, consider testing them in a separate test repository to ensure they work as intended.
+* **Testing:** Before implementing these workflows in your main repositories, consider testing them in a separate test repository to ensure they work as intended.
 
-- **Documentation:** Keep your team informed about the synchronization process and provide clear documentation for using the proposed workflows.
+* **Documentation:** Keep your team informed about the synchronization process and provide clear documentation for using the proposed workflows.
 
 ### Conclusion
 
