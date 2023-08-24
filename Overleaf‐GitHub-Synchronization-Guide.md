@@ -2,13 +2,13 @@ This guide outlines a streamlined process for synchronizing the GitHub developme
 
 ### Approach
 
-1. Create a new private repository on your github account, and named it as `<project_name>_<issue_id>_sync`. 
+1. Create a new private repository on your own github account, and name it as `<project_name>_<issue_id>_sync`. 
 
-2. Clone the development branch `<issue_branch_name>` to repository `<project_name>_<issue_id>_sync`(so it becomes a `master` branch).
+2. Clone the development branch `<issue_branch_name>` to mirror repository(so it becomes a `master` branch).
 
-3. Pull the `master` branch of `<project_name>_<issue_id>_sync` repo into overleaf, make edits and push back to that `master` branch.
+3. Pull the `master` branch of mirror repository into Overleaf, make edits and push back to that `master` branch.
 
-4. Merge the `master` branch in repository `<project_name>_<issue_id>_sync` back to development branch `<issue_branch_name>`.
+4. Merge the `master` branch in mirror repository back to development branch `<issue_branch_name>`.
 
 ### Step-by-Step Instructions
 
@@ -41,54 +41,41 @@ git push <remote_repo_name> <issue_branch_name>`
 
 #### 3. Pull the master branch of the new mirror repository into overleaf, make edits and push back
 
-* First open a new Overleaf project and import from GitHub:  
+* Open a new Overleaf project and import from GitHub:  
 Go to the [Overleaf Website](https://www.overleaf.com/) and log in to your account. In your Overleaf, click on the "New Project" at the top left corner. Select "Import from GitHub" from the dropdown menu. If you haven't connected your Overleaf account to GitHub before, you might need to refer [here](https://www.overleaf.com/learn/how-to/GitHub_Synchronization#Linking_your_Overleaf_account_to_your_GitHub_account) to authorize the connection. If connected, a window will pop up showing your GitHub repositories. Choose the new mirror repository (the one where you pushed the development branch earlier). Click the "Import to Overleaf" button. Overleaf will start importing the repository and its files.
 
 * Edit in Overleaf:  
 Once the import is complete, you'll see the files and you can make edits directly in the Overleaf editor. As you make edits, Overleaf will automatically save your changes. You can preview your changes by clicking the "Recompile" button or the "Preview" button in Overleaf.
 
-* Push Changes Back to GitHub:  
+* Commit and push Changes Back to GitHub:  
 After you've made your edits and are satisfied with the changes, go back to the "Menu" and click on "GitHub Sync." Select "Push Overleaf Changes to GitHub." Overleaf will create a commit with your changes and push it to the new mirror repository of development branch. Then you can view Changes on GitHub:
 
 
 #### 4. Merge the master branch in the mirror repository back to the development branch.
 
-* Fetch the Remote Branch:
-
-   In your terminal, navigate to the directory of your local repository (the original repository). Fetch the the `master` branch from the `<remote_repo_name>` remote mirror repository.
-
+* Fetch the Remote Branch:  
+In your terminal, navigate to the directory of your local repository (the original repository). Fetch the the `master` branch from the `<remote_repo_name>` remote mirror repository.
    ```bash
    git fetch <remote_repo_name> <issue_branch_name>
    ```
-
-* Create and Switch to a New Local Branch:
-
-   Create a new local branch named `temp_<issue_id>` that will temporarily hold the changes from the fetched remote branch.
-
+* Create and Switch to a New Local Branch:  
+Create a new local branch named `temp_<issue_id>` that will temporarily hold the changes from the fetched remote branch.
    ```bash
    git checkout -b temp_<issue_id> <remote_repo_name>/<issue_branch_name>
    ```
-
-* Merge the Changes into the Development Branch:
-
-   Switch back to the development branch of the original repository.
-
+* Merge the Changes into the Development Branch:  
+Switch back to the development branch of the original repository.
    ```bash
    git checkout <issue_branch_name>
    ```
-
    Merge the changes from the temp branch into the development branch.
-
    ```bash
    git merge temp_<issue_id>
    ```
-
    Resolve any merge conflicts if they arise during the merge process.
 
-* Push the Changes to the Original Repository:
-
-   Once the merge is complete, push the changes to the `development` branch of the original repository on GitHub.
-
+* Push the Changes to the Original Repository:  
+Once the merge is complete, push the changes to the `development` branch of the original repository on GitHub.
    ```bash
    git push origin <issue_branch_name>
    ```
