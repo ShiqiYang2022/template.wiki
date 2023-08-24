@@ -79,7 +79,7 @@ Switch back to the development branch of the original repository.
 
 ### Automation
 
-We can use GitHub Actions workflow automates syncing between a development branch and a mirror repository(Step 2 and Step 4 above). It triggers on pushes to specified branches, copies changes to the mirror repository, and merges changes back into the original dev branch. This ensures both repositories stay in sync, simplifying the syncronization process.
+We can use GitHub Actions workflow automates syncing between a development branch and a mirror repository([Step 2](https://github.com/ShiqiYang2022/template/wiki/Overleaf%E2%80%90GitHub-Synchronization-Guide#2-clone-the-development-branch-to-the-new-mirror-repository) and Step 4 above). It triggers on pushes to specified branches, copies changes to the mirror repository, and merges changes back into the original dev branch. This ensures both repositories stay in sync, simplifying the syncronization process.
 
 ```yaml
 name: Sync to Mirror Repository <project_name>_<issue_id>_sync
