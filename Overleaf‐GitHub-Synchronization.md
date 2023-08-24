@@ -32,17 +32,17 @@ Once you've filled in the necessary details, click the "Create repository" butto
 #### 2. Clone the development branch to the new mirror repository
 
 * First switch to the branch you want to sync with:  
-```bash
-git checkout <issue_branch_name>
-```
+   ```bash
+   git checkout <issue_branch_name>
+   ```
 * Add `<project_name>_<issue_id>_sync` as a new remote repository in local repository:  
-```bash
-git remote add <remote_repo_name> https://github.com/<your_username>/<project_name>_<issue_id>_sync
-```
-* Push the branch to `template_overleaf_sync`:  
-```bash
-git push <remote_repo_name> <issue_branch_name>
-```
+   ```bash
+   git remote add <remote_repo_name> https://github.com/<your_username>/<project_name>_<issue_id>_sync
+   ```
+* Push the branch to `template_overleaf_sync`:
+   ```bash
+   git push <remote_repo_name> <issue_branch_name>
+   ```
 
 #### 3. Pull the master branch of the new mirror repository into overleaf, make edits and push back
 
