@@ -36,7 +36,7 @@ git remote add <remote_repo_name> https://github.com/<your_username>/<project_na
 ```
 * Push the branch to `template_overleaf_sync`:  
 ```bash
-git push <remote_repo_name> <issue_branch_name>`
+git push <remote_repo_name> <issue_branch_name>
 ```
 
 #### 3. Pull the master branch of the new mirror repository into overleaf, make edits and push back
