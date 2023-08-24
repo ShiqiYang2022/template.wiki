@@ -77,6 +77,64 @@ Switch back to the development branch of the original repository.
    git push origin <issue_branch_name>
    ```
 
+### Automation
+
+We can use GitHub Actions workflow automates syncing between a development branch and a mirror repository(Step 2 and Step 4 above). It triggers on pushes to specified branches, copies changes to the mirror repository, and merges changes back into the original dev branch. This ensures both repositories stay in sync, simplifying the syncronization process.
+
+```yaml
+name: Sync to Mirror Repository <project_name>_<issue_id>_sync
+
+on:
+  push:
+    branches:
+      - '<issue_branch_name>'
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@v2
+
+    - name: Push to Mirror Repository
+      run: |
+        git remote add mirror https://github.com/<your_username>/<project_name>_<issue_id>_sync.git
+        git push mirror <issue_branch_name>
+```
+
+
+```yaml
+
+name: Sync Back to Dev Branch <issue_id>
+
+on:
+  push:
+    branches:
+      - '<master_branch_name>'
+
+jobs:
+  sync_back:
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: Checkout code from mirror
+      uses: actions/checkout@v2
+      with:
+        ref: '<master_branch_name>'
+
+    - name: Checkout dev repository
+      run: |
+        git clone https://github.com/<original_repo_username>/<project_name>.git
+        cd <project_name>
+        git checkout <issue_branch_name>
+
+    - name: Merge and Push
+      run: |
+        cd <project_name>
+        git pull ../
+        git push origin <issue_branch_name>
+
+```
 merge conflict
 
 token
