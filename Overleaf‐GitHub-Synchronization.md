@@ -13,7 +13,7 @@ This guide outlines a streamlined process for synchronizing the GitHub developme
 
 ### Collaboration
 
-To collaborate with your collaborators, you only need to share the Overleaf project. By sharing with your collaborators, they can commit changes to the document in real-time(more details are provided in Step 3 below), without needing permissions for the associated mirror repository on GitHub. 
+To collaborate with your collaborators, you only need to share the Overleaf project. By sharing with your collaborators, they can commit changes to the document in real-time(more details are provided in [Step 3](https://github.com/ShiqiYang2022/template/wiki/Overleaf%E2%80%90GitHub-Synchronization#3-pull-the-master-branch-of-the-new-mirror-repository-into-overleaf-make-edits-and-push-back) below), without needing permissions for the associated mirror repository on GitHub. 
 
 ### Step-by-Step Instructions
 
