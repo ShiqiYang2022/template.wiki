@@ -123,10 +123,14 @@ jobs:
         cd <project_name>_<issue_id>_sync
         git checkout <master_branch_name>
 
-    - name: Push to Mirror Repository
+    - name: Merge and Push
       run: |
-        git remote add mirror https://github.com/<your_username>/<project_name>_<issue_id>_sync.git
-        git push mirror <issue_branch_name>
+        cd <project_name>_<issue_id>_sync
+        git config pull.rebase false
+        git config --global user.email "you@example.com"
+        git config --global user.name "Your GitHub Username"
+        git pull ../ <issue_branch_name>
+        git push origin <master_branch_name>
 ```
 
 #### For [Step 4](https://github.com/ShiqiYang2022/template/wiki/Overleaf%E2%80%90GitHub-Synchronization-Guide#4-merge-the-master-branch-in-the-mirror-repository-back-to-the-development-branch): Merge the main branch of the mirror repository back to the development branch
