@@ -101,9 +101,27 @@ on:
 jobs:
   sync:
     runs-on: ubuntu-latest
+
+    steps:
+    - name: Setup SSH keys
+      run: |
+        mkdir -p ~/.ssh
+        echo "${{ secrets.SSH_PRIVATE_KEY }}" > ~/.ssh/id_ed25519
+        chmod 600 ~/.ssh/id_ed25519
+        ssh-keyscan github.com >> ~/.ssh/known_hosts
+
     steps:
     - name: Checkout code
       uses: actions/checkout@v2
+      with:
+        ref: '<issue_branch_name>'
+
+    - name: Checkout mirror repository
+      run: |
+        git clone git@github.com:<mirror_repo_username>/<project_name>_<issue_id>_sync.git
+        git fetch --unshallow
+        cd <project_name>_<issue_id>_sync
+        git checkout <master_branch_name>
 
     - name: Push to Mirror Repository
       run: |
