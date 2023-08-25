@@ -170,7 +170,7 @@ jobs:
       with:
         ref: '<master_branch_name>'
 
-    - name: Checkout dev repository
+    - name: Checkout dev branch
       run: |
         git clone git@github.com:<original_repo_username>/<project_name>.git
         git fetch --unshallow
