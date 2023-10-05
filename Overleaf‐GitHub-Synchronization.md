@@ -1,6 +1,8 @@
-This guide outlines a streamlined process for synchronizing the GitHub development branch with Overleaf, allowing you to collaborate on `.tex` documents seamlessly. When there is an issue that requires to make edits on Overleaf, the approach is as follows:
+This guide outlines a streamlined process for synchronizing the GitHub development branch with Overleaf, allowing you to collaborate on `.tex` documents seamlessly. 
 
 ### Approach
+
+When there is an issue that requires to make edits on Overleaf, the approach is as follows:
 
 1. Create a new, **blank** private repository on your own github account, and name it as `<project_name>_<issue_id>_sync`. 
 
