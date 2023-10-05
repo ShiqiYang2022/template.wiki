@@ -92,7 +92,7 @@ We can use GitHub Actions workflow automates syncing between a development branc
 
 #### Setup GitHub Actions Secrets
 
-1. The owner of the repository(or collaborators if it's a lab project) [generate an SSH key](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent) without a passphrase on your local machine. (If you have already set up this, you can skip this.) [Add](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account) this SSH public key to your GitHub account under Settings -> SSH and GPG keys. 
+1. The owner of the repository(or collaborators if it's a lab project) [generate an SSH key](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent) without a passphrase on his local machine. (If he has already set up, then skip this.) [Add](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account) this SSH public key to owner's GitHub account under Settings -> SSH and GPG keys. 
 2. Store the corresponding SSH private key in your GitHub Actions Secrets, please refer [here](https://docs.github.com/en/actions/security-guides/encrypted-secrets) for details. This allows GitHub Actions to authenticate as you, without needing to enter a passphrase.
 3. Create a new GitHub Actions Secrets named "email", and add the email of your Github Account into that Secret.
 
@@ -115,7 +115,14 @@ Go to repository -> Actions -> set up a workflow yourself/New workflow, and past
 
 
 
-# TODO
-Known limitations. For example, Git LFS.
+### Known limitations for Overleaf Git system
 
-If it is personal project rather than lab project, the owner of the repository need to set up private SSH keys for automation.
+- Symlinks: The Overleaf Git system does not handle Symlinks. A symlink can be pushed into an Overleaf project, but will be converted to a regular file, and will over-write the local symlink the next time the project is pulled.
+
+- File Permissions: The Overleaf Git system does not preserve execute permissions. When working with GitHub sync, if any files with the execute bit in GitHub are synced to Overleaf, an automatic commit is triggered by Overleaf to reset the file permissions.
+
+- Git LFS: Overleaf projects do not support Git Large File Storage.
+
+- Connecting an existing project to an existing repository: It is not possible to synchronize an existing Overleaf project with an existing Github repository. That's the reason why we need to create a blank project initially.
+
+- Authorship of pushes to GitHub: The only Github user that Overleaf is aware of is the user who's GitHub account is linked to the Overleaf account and owns that project. All commits are made using a GitHub API which explicitly makes those commits using that users's identity. So all commits will show in the GitHub Git history as coming from the linked user.
