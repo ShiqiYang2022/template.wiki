@@ -90,12 +90,12 @@ Switch back to the development branch of the original repository.
 
 We can use GitHub Actions workflow automates syncing between a development branch and a mirror repository([Step 2](https://github.com/ShiqiYang2022/template/wiki/Overleaf%E2%80%90GitHub-Synchronization-Guide#2-clone-the-development-branch-to-the-new-mirror-repository) and [Step 4](https://github.com/ShiqiYang2022/template/wiki/Overleaf%E2%80%90GitHub-Synchronization-Guide#4-merge-the-master-branch-in-the-mirror-repository-back-to-the-development-branch) above). It triggers on pushes to specified branches, copies changes to the mirror repository, and also triggers on push on the mirror repo to merges changes back into the original dev branch. This ensures both repositories stay in sync, simplifying the syncronization process.
 
-#### Setting up an SSH key without a passphrase and adding it to GitHub Actions Secrets
+#### Setup GitHub Actions Secrets
 
-1. [Generate an SSH key](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent) without a passphrase on your local machine. (If you have already set up this, you can skip this.) [Add](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account) this SSH public key to your GitHub account under Settings > SSH and GPG keys. 
-2. Store the corresponding SSH private key in your GitHub Actions Secrets, please refer [here](https://docs.github.com/en/actions/security-guides/encrypted-secrets) for details.
+1. [Generate an SSH key](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent) without a passphrase on your local machine. (If you have already set up this, you can skip this.) [Add](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account) this SSH public key to your GitHub account under Settings -> SSH and GPG keys. 
+2. Store the corresponding SSH private key in your GitHub Actions Secrets, please refer [here](https://docs.github.com/en/actions/security-guides/encrypted-secrets) for details. This allows GitHub Actions to authenticate as you, without needing to enter a passphrase.
+3. Create a new GitHub Actions Secrets named "email", and add the email of your Github Account into that Secret.
 
-This allows GitHub Actions to authenticate as you, without needing to enter a passphrase.
 
 #### For [Step 2](https://github.com/ShiqiYang2022/template/wiki/Overleaf%E2%80%90GitHub-Synchronization-Guide#2-clone-the-development-branch-to-the-new-mirror-repository): Clone development branch to new mirror repository
 You can set up a GitHub Actions workflow in your original repository. When a new commit is made to the development branch (e.g., <issue_branch_name>), this workflow will automatically push the branch to a new mirror repository (e.g., <project_name>_<issue_id>_sync).
