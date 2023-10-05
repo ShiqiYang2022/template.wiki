@@ -99,92 +99,11 @@ This allows GitHub Actions to authenticate as you, without needing to enter a pa
 You can set up a GitHub Actions workflow in your original repository. When a new commit is made to the development branch (e.g., <issue_branch_name>), this workflow will automatically push the branch to a new mirror repository (e.g., <project_name>_<issue_id>_sync).
 
 
-```yaml
-name: Sync to Mirror Repository <project_name>_<issue_id>_sync
+[Sync_to_mirror.txt](https://github.com/ShiqiYang2022/template/files/12822950/Sync_to_mirror.txt)
 
-on:
-  push:
-    branches:
-      - '<issue_branch_name>'
-
-jobs:
-  sync:
-    runs-on: ubuntu-latest
-
-    steps:
-    - name: Setup SSH keys
-      run: |
-        mkdir -p ~/.ssh
-        echo "${{ secrets.SSH_PRIVATE_KEY }}" > ~/.ssh/id_ed25519
-        chmod 600 ~/.ssh/id_ed25519
-        ssh-keyscan github.com >> ~/.ssh/known_hosts
-
-    - name: Checkout code
-      uses: actions/checkout@v2
-      with:
-        ref: '<issue_branch_name>'
-
-    - name: Checkout mirror repository
-      run: |
-        git clone git@github.com:<mirror_repo_username>/<project_name>_<issue_id>_sync.git
-        git fetch --unshallow
-        cd <project_name>_<issue_id>_sync
-        git checkout <master_branch_name>
-
-    - name: Merge and Push
-      run: |
-        cd <project_name>_<issue_id>_sync
-        git config pull.rebase false
-        git config --global user.email "you@example.com"
-        git config --global user.name "Your GitHub Username"
-        git pull ../ <issue_branch_name>
-        git push origin <master_branch_name>
-```
 
 #### For [Step 4](https://github.com/ShiqiYang2022/template/wiki/Overleaf%E2%80%90GitHub-Synchronization-Guide#4-merge-the-master-branch-in-the-mirror-repository-back-to-the-development-branch): Merge the main branch of the mirror repository back to the development branch
 
 You can also set up a GitHub Actions workflow in the mirror repository. When a new commit is made to the main branch, it will automatically merge these changes into the development branch of the original repository.
 
-```yaml
-
-name: Sync Back to Dev Branch <issue_id>
-
-on:
-  push:
-    branches:
-      - '<master_branch_name>'
-
-jobs:
-  sync_back:
-    runs-on: ubuntu-latest
-
-    steps:
-    - name: Setup SSH keys
-      run: |
-        mkdir -p ~/.ssh
-        echo "${{ secrets.SSH_PRIVATE_KEY }}" > ~/.ssh/id_ed25519
-        chmod 600 ~/.ssh/id_ed25519
-        ssh-keyscan github.com >> ~/.ssh/known_hosts
-
-    - name: Checkout code from mirror
-      uses: actions/checkout@v2
-      with:
-        ref: '<master_branch_name>'
-
-    - name: Checkout dev branch
-      run: |
-        git clone git@github.com:<original_repo_username>/<project_name>.git
-        git fetch --unshallow
-        cd <project_name>
-        git checkout <issue_branch_name>
-
-    - name: Merge and Push
-      run: |
-        cd <project_name>
-        git config pull.rebase false
-        git config --global user.email "you@example.com"
-        git config --global user.name "Your GitHub Username"
-        git pull ../ <master_branch_name>
-        git push origin <issue_branch_name>
-
-```
+[Sync_back_dev_branch.txt](https://github.com/ShiqiYang2022/template/files/12822956/Sync_back_dev_branch.txt)
