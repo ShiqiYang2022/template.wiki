@@ -4,7 +4,7 @@ This guide outlines a streamlined process for synchronizing the GitHub developme
 
 1. Create a new, **blank** private repository on your own github account, and name it as `<project_name>_<issue_id>_sync`. 
 
-2. Clone the development branch `<issue_branch_name>` to mirror repository(so it becomes a `master` branch).
+2. Clone the development branch `<issue_branch_name>` to mirror repository(so it becomes a `master` branch in that repo by default).
 
 3. Pull the `master` branch of mirror repository into Overleaf, make edits and push back to that `master` branch.
 
@@ -21,7 +21,7 @@ To collaborate with your collaborators, you only need to share the Overleaf proj
 
 #### 1. Create a new private repository
 
-Log in your personal account, click on the "+" sign at the top right corner of the page. From the dropdown menu, select "New repository." You'll be taken to the "Create a new repository" page. Please make sure you crate the repository via Github Online, instead of Github Desktop.
+Log in your personal account, click on the "+" sign at the top right corner of the page. From the dropdown menu, select "New repository." You'll be taken to the "Create a new repository" page. Please make sure you create the repository via Github Online, instead of Github Desktop.
 
 Fill in the following details:
 
@@ -112,3 +112,10 @@ You can also set up a GitHub Actions workflow in the mirror repository. When a n
 Go to repository -> Actions -> set up a workflow yourself/New workflow, and paste the lines of `Sync_back_dev_branch.txt` into the `.yml` workflow.
 
 [Sync_back_dev_branch.txt](https://github.com/ShiqiYang2022/template/files/12822956/Sync_back_dev_branch.txt)
+
+
+
+# TODO
+Known limitations. For example, Git LFS.
+
+If it is personal project rather than lab project, the owner of the repository need to set up private SSH keys for automation.
