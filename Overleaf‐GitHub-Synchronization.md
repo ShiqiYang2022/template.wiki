@@ -19,7 +19,7 @@ To collaborate with your collaborators, you only need to share the Overleaf proj
 
 ### Step-by-Step Instructions
 
-#### 1. Create a new private repository
+**1. Create a new private repository**
 
 Log in your personal account, click on the "+" sign at the top right corner of the page. From the dropdown menu, select "New repository." You'll be taken to the "Create a new repository" page. Please make sure you create the repository via Github Online, instead of Github Desktop.
 
@@ -33,7 +33,7 @@ Fill in the following details:
 
 Once you've filled in the necessary details, click the "Create repository" button at the bottom of the page.
 
-#### 2. Clone the development branch to the new mirror repository
+**2. Clone the development branch to the new mirror repository**
 
 * First switch to the branch you want to sync with:  
    ```bash
@@ -48,7 +48,7 @@ Once you've filled in the necessary details, click the "Create repository" butto
    git push <remote_repo_name> <issue_branch_name>
    ```
 
-#### 3. Pull the master branch of the new mirror repository into overleaf, make edits and push back
+**3. Pull the master branch of the new mirror repository into overleaf, make edits and push back**
 
 * Open a new Overleaf project and import from GitHub:  
 Go to the [Overleaf Website](https://www.overleaf.com/) and log in to your account. In your Overleaf, click on the "New Project" at the top left corner. Select "Import from GitHub" from the dropdown menu. If you haven't connected your Overleaf account to GitHub before, you might need to refer [here](https://www.overleaf.com/learn/how-to/GitHub_Synchronization#Linking_your_Overleaf_account_to_your_GitHub_account) to authorize the connection. If connected, a window will pop up showing your GitHub repositories. Choose the new mirror repository (the one where you pushed the development branch earlier). Click the "Import to Overleaf" button. Overleaf will start importing the repository and its files.
@@ -60,7 +60,7 @@ Once the import is complete, you'll see the files and you can make edits directl
 After you've made your edits and are satisfied with the changes, go back to the "Menu" and click on "GitHub Sync." Select "Push Overleaf Changes to GitHub." Overleaf will create a commit with your changes and push it to the new mirror repository of development branch. Then you can view Changes on GitHub:
 
 
-#### 4. Merge the master branch in the mirror repository back to the development branch.
+**4. Merge the master branch in the mirror repository back to the development branch.**
 
 * Fetch the remote branch:  
 In your terminal, navigate to the directory of your local repository (the original repository). Fetch the the `master` branch from the `<remote_repo_name>` remote mirror repository.
@@ -90,14 +90,15 @@ Switch back to the development branch of the original repository.
 
 We can use GitHub Actions workflow automates syncing between a development branch and a mirror repository([Step 2](https://github.com/ShiqiYang2022/template/wiki/Overleaf%E2%80%90GitHub-Synchronization-Guide#2-clone-the-development-branch-to-the-new-mirror-repository) and [Step 4](https://github.com/ShiqiYang2022/template/wiki/Overleaf%E2%80%90GitHub-Synchronization-Guide#4-merge-the-master-branch-in-the-mirror-repository-back-to-the-development-branch) above). It triggers on pushes to specified branches, copies changes to the mirror repository, and also triggers on push on the mirror repo to merges changes back into the original dev branch. This ensures both repositories stay in sync, simplifying the syncronization process.
 
-#### Setup GitHub Actions Secrets
+**Setup GitHub Actions Secrets**
 
 1. The owner of the repository(or collaborators if it's a lab project) [generate an SSH key](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent) without a passphrase on his local machine. (If he has already set up, then skip this.) [Add](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account) this SSH public key to owner's GitHub account under Settings -> SSH and GPG keys. 
 2. Store the corresponding SSH private key in your GitHub Actions Secrets, please refer [here](https://docs.github.com/en/actions/security-guides/encrypted-secrets) for details. This allows GitHub Actions to authenticate as you, without needing to enter a passphrase.
 3. Create a new GitHub Actions Secrets named "email", and add the email of your Github Account into that Secret.
 
 
-#### For [Step 2](https://github.com/ShiqiYang2022/template/wiki/Overleaf%E2%80%90GitHub-Synchronization-Guide#2-clone-the-development-branch-to-the-new-mirror-repository): Clone development branch to new mirror repository
+**For [Step 2](https://github.com/ShiqiYang2022/template/wiki/Overleaf%E2%80%90GitHub-Synchronization-Guide#2-clone-the-development-branch-to-the-new-mirror-repository): Clone development branch to new mirror repository**
+
 You can set up a GitHub Actions workflow in your original repository. When a new commit is made to the development branch (e.g., <issue_branch_name>), this workflow will automatically push the branch to a new mirror repository (e.g., <project_name>_<issue_id>_sync).
 
 Go to your_repository -> Actions -> set up a workflow yourself/New workflow, and paste the lines of `Sync_to_mirror.txt` into the `.yml` workflow.
@@ -105,7 +106,7 @@ Go to your_repository -> Actions -> set up a workflow yourself/New workflow, and
 [Sync_to_mirror.txt](https://github.com/ShiqiYang2022/template/files/12822950/Sync_to_mirror.txt)
 
 
-#### For [Step 4](https://github.com/ShiqiYang2022/template/wiki/Overleaf%E2%80%90GitHub-Synchronization-Guide#4-merge-the-master-branch-in-the-mirror-repository-back-to-the-development-branch): Merge the main branch of the mirror repository back to the development branch
+**For [Step 4](https://github.com/ShiqiYang2022/template/wiki/Overleaf%E2%80%90GitHub-Synchronization-Guide#4-merge-the-master-branch-in-the-mirror-repository-back-to-the-development-branch): Merge the main branch of the mirror repository back to the development branch**
 
 You can also set up a GitHub Actions workflow in the mirror repository. When a new commit is made to the main branch, it will automatically merge these changes into the development branch of the original repository.
 
