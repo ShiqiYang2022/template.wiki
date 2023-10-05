@@ -21,7 +21,9 @@ To collaborate with your collaborators, you only need to share the Overleaf proj
 
 #### 1. Create a new private repository
 
-Log in your personal account, click on the "+" sign at the top right corner of the page. From the dropdown menu, select "New repository." You'll be taken to the "Create a new repository" page. Fill in the following details:
+Log in your personal account, click on the "+" sign at the top right corner of the page. From the dropdown menu, select "New repository." You'll be taken to the "Create a new repository" page. Please make sure you crate the repository via Github Online, instead of Github Desktop.
+
+Fill in the following details:
 
 * Repository Name: Choose the name `<project_name>_<issue_id>_sync` for your repository. 
 * Visibility: Choose "Private." This will ensure that only you can access the repository's content.
