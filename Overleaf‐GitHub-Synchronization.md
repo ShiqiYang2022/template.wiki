@@ -92,7 +92,7 @@ We can use GitHub Actions workflow automates syncing between a development branc
 
 #### Setup GitHub Actions Secrets
 
-1. [Generate an SSH key](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent) without a passphrase on your local machine. (If you have already set up this, you can skip this.) [Add](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account) this SSH public key to your GitHub account under Settings -> SSH and GPG keys. 
+1. The owner of the repository(or collaborators if it's a lab project) [generate an SSH key](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent) without a passphrase on your local machine. (If you have already set up this, you can skip this.) [Add](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account) this SSH public key to your GitHub account under Settings -> SSH and GPG keys. 
 2. Store the corresponding SSH private key in your GitHub Actions Secrets, please refer [here](https://docs.github.com/en/actions/security-guides/encrypted-secrets) for details. This allows GitHub Actions to authenticate as you, without needing to enter a passphrase.
 3. Create a new GitHub Actions Secrets named "email", and add the email of your Github Account into that Secret.
 
