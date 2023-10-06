@@ -41,11 +41,11 @@ Once you've filled in the necessary details, click the "Create repository" butto
    ```bash
    git checkout <issue_branch_name>
    ```
-* Add `<project_name>_<issue_id>_sync` as a new remote repository in local repository:  
+* Add `<project_name>_<issue_branch_name>_sync` as a new remote repository in local repository:  
    ```bash
    git remote add <remote_repo_name> https://github.com/<your_username>/<project_name>_<issue_branch_name>_sync
    ```
-* Push the branch to `template_overleaf_sync`:
+* Push the branch to the remote repo `<project_name>_<issue_branch_name>_sync`:
    ```bash
    git push <remote_repo_name> <issue_branch_name>
    ```
