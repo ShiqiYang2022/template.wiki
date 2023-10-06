@@ -107,6 +107,8 @@ Go to your_repository -> Actions -> set up a workflow yourself/New workflow, and
 
 [Sync_to_mirror.txt](https://github.com/ShiqiYang2022/template/files/12822950/Sync_to_mirror.txt)
 
+After adding that workflow, you must pull the update to your development branch.
+
 
 **For [Step 4](https://github.com/ShiqiYang2022/template/wiki/Overleaf%E2%80%90GitHub-Synchronization-Guide#4-merge-the-master-branch-in-the-mirror-repository-back-to-the-development-branch): Merge the main branch of the mirror repository back to the development branch**
 
@@ -116,7 +118,7 @@ Go to repository -> Actions -> set up a workflow yourself/New workflow, and past
 
 [Sync_back_dev_branch.txt](https://github.com/ShiqiYang2022/template/files/12822956/Sync_back_dev_branch.txt)
 
-
+After adding that workflow, you must pull the update to your development branch.
 
 ### Known limitations for Overleaf Git system
 
