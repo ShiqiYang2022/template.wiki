@@ -27,7 +27,7 @@ Log in your personal account, click on the "+" sign at the top right corner of t
 
 Fill in the following details:
 
-* Repository Name: Choose the name `<project_name>_<issue_id>_sync` for your repository. 
+* Repository Name: Choose the name `<project_name>_<issue_branch_name>_sync` for your repository. 
 * Visibility: Choose "Private." This will ensure that only you can access the repository's content.
 * Initialize this repository with: Leave this option unchecked. We want to create a blank repository without any initial files.
 * Add .gitignore: You can skip this step by scrolling down.
@@ -43,7 +43,7 @@ Once you've filled in the necessary details, click the "Create repository" butto
    ```
 * Add `<project_name>_<issue_id>_sync` as a new remote repository in local repository:  
    ```bash
-   git remote add <remote_repo_name> https://github.com/<your_username>/<project_name>_<issue_id>_sync
+   git remote add <remote_repo_name> https://github.com/<your_username>/<project_name>_<issue_branch_name>_sync
    ```
 * Push the branch to `template_overleaf_sync`:
    ```bash
