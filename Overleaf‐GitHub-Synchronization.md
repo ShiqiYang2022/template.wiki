@@ -4,7 +4,7 @@ This guide outlines a streamlined process for synchronizing the GitHub developme
 
 When there is an issue that requires to make edits on Overleaf, the approach is as follows:
 
-1. Create a new, **blank** private repository on your own github account, and name it as `<project_name>_<issue_id>_sync`. 
+1. Create a new, **blank** private repository on your own github account, and name it as `<project_name>_<issue_branch_name>_sync`. 
 
 2. Clone the development branch `<issue_branch_name>` to mirror repository(so it becomes a `master` branch in that repo by default).
 
