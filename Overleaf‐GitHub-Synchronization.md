@@ -120,8 +120,6 @@ Go to repository -> Actions -> set up a workflow yourself/New workflow, and past
 
 [Sync_back_dev_branch.txt](https://github.com/ShiqiYang2022/template/files/12822956/Sync_back_dev_branch.txt)
 
-After adding that workflow, you must pull the update to your development branch.
-
 ### Known limitations for Overleaf Git system
 
 - Symlinks: The Overleaf Git system does not handle Symlinks. A symlink can be pushed into an Overleaf project, but will be converted to a regular file, and will over-write the local symlink the next time the project is pulled.
