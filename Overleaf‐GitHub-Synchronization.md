@@ -103,7 +103,7 @@ Before you setup Github Action, please make sure the mirror repository is not a 
 
 **For [Step 2](https://github.com/ShiqiYang2022/template/wiki/Overleaf%E2%80%90GitHub-Synchronization-Guide#2-clone-the-development-branch-to-the-new-mirror-repository): Clone development branch to new mirror repository**
 
-You can set up a GitHub Actions workflow in your original repository. When a new commit is made to the development branch (e.g., <issue_branch_name>), this workflow will automatically push the branch to a new mirror repository (e.g., <project_name>_<issue_id>_sync).
+You can set up a GitHub Actions workflow in your original repository. When a new commit is made to the development branch (e.g., <issue_branch_name>), this workflow will automatically push the branch to a new mirror repository (e.g., <project_name>_<issue_branch_name>_sync).
 
 Go to your_repository -> Actions -> set up a workflow yourself/New workflow, and paste the lines of `Sync_to_mirror.txt` into the `.yml` workflow.
 
