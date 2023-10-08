@@ -8,7 +8,7 @@ When there is an issue that requires to make edits on Overleaf, the approach is 
 
 2. Clone the development branch `<issue_branch_name>` to mirror repository(so it becomes a `master` branch in that repo by default).
 
-3. Pull the `master` branch of mirror repository into Overleaf, make edits and push back to that `master` branch.
+3. Pull the `master` branch of mirror repository into Overleaf, creating a mirror project, make edits and push back to that `master` branch.
 
 4. Merge the `master` branch in mirror repository back to development branch `<issue_branch_name>`.
 
