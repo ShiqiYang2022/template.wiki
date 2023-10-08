@@ -105,7 +105,7 @@ Before you setup Github Action, please make sure the mirror repository is not a 
 3. Create a new GitHub Actions Secrets named "email", and add the email of your Github Account into that Secret.
 
 
-**Automate [Step 2](https://github.com/ShiqiYang2022/template/wiki/Overleaf%E2%80%90GitHub-Synchronization-Guide#2-clone-the-development-branch-to-the-new-mirror-repository): Clone development branch to new mirror repository**
+**Automate Step 2: Clone development branch to new mirror repository**
 
 You can set up a GitHub Actions workflow in your original repository. When a new commit is made to the development branch (e.g., <issue_branch_name>), this workflow will automatically push the branch to a new mirror repository (e.g., <project_name>_<issue_branch_name>_sync).
 
@@ -116,7 +116,7 @@ Go to your_repository -> Actions -> set up a workflow yourself/New workflow, and
 After adding that workflow, you _must pull the update_ from `master` to your development branch.
 
 
-**Automate [Step 4](https://github.com/ShiqiYang2022/template/wiki/Overleaf%E2%80%90GitHub-Synchronization-Guide#4-merge-the-master-branch-in-the-mirror-repository-back-to-the-development-branch): Merge the main branch of the mirror repository back to the development branch**
+**Automate Step 4: Merge the main branch of the mirror repository back to the development branch**
 
 You can also set up a GitHub Actions workflow in the mirror repository. When a new commit is made to the main branch, it will automatically merge these changes into the development branch of the original repository. 
 
