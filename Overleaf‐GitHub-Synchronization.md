@@ -128,7 +128,7 @@ Go to repository -> Actions -> set up a workflow yourself/New workflow, and past
 
 **Notice**
 
-We currently get both "success"/"failed" messages for the Actions even if it is working as expected. You can change the settings to mute the notification of Github Action [here](https://github.com/settings/notifications).
+We currently get both "success"/"failed" messages for the Actions even if it is working as expected. You can change the settings to mute the notification of Github Action [here](https://github.com/settings/notifications) in System -> Actions.
 
 
 ### Known limitations for Overleaf Git system
