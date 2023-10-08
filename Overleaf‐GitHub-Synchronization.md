@@ -100,11 +100,11 @@ Before you setup Github Action, please make sure the mirror repository is not a 
 
 **1. Setup GitHub Actions Secrets**
 
-1.1 The owner of the repository(or collaborators if it's a lab project) [generate an SSH key](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent) without a passphrase on his local machine. (If he has already set up, then skip this.) [Add](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account) this SSH public key to owner's GitHub account under Settings -> SSH and GPG keys. 
+- The owner of the repository(or collaborators if it's a lab project) [generate an SSH key](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent) without a passphrase on his local machine. (If he has already set up, then skip this.) [Add](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account) this SSH public key to owner's GitHub account under Settings -> SSH and GPG keys. 
 
-1.2 Store the corresponding SSH private key in your GitHub Actions Secrets in _both_ mirror repo and original repo, and name it as `SSH_PRIVATE_KEY`, please refer [here](https://docs.github.com/en/actions/security-guides/encrypted-secrets) for details. This allows GitHub Actions to authenticate as you, without needing to enter a passphrase. You should copy the full key, including `-----BEGIN OPENSSH PRIVATE KEY-----`, and `-----END OPENSSH PRIVATE KEY-----`.
+- Store the corresponding SSH private key in your GitHub Actions Secrets in _both_ mirror repo and original repo, and name it as `SSH_PRIVATE_KEY`, please refer [here](https://docs.github.com/en/actions/security-guides/encrypted-secrets) for details. This allows GitHub Actions to authenticate as you, without needing to enter a passphrase. You should copy the full key, including `-----BEGIN OPENSSH PRIVATE KEY-----`, and `-----END OPENSSH PRIVATE KEY-----`.
 
-1.3 Create a new GitHub Actions Secrets named "email", and add the email of your Github Account into that Secret.
+- Create a new GitHub Actions Secrets named "email", and add the email of your Github Account into that Secret.
 
 
 **2. Automate Step 2: Clone development branch to new mirror repository**
