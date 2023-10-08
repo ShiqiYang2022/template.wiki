@@ -1,4 +1,4 @@
-This guide outlines a streamlined process for synchronizing the GitHub development branch with Overleaf, allowing you to collaborate on `.tex` documents seamlessly. 
+This guide outlines a streamlined process for synchronizing the GitHub development(issue) branch with Overleaf, allowing you to collaborate on `.tex` documents. 
 
 ### Approach
 
