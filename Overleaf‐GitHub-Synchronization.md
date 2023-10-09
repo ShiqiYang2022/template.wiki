@@ -61,7 +61,7 @@ Once you've filled in the necessary details, click the "Create repository" butto
    git push <remote_repo_name> <issue_branch_name>
    ```
 
-* If there's further pushes on the original development branch, we can _navigate to the mirror repo directory_, and sync to the mirror repo by executing these commands:
+* If (in the future) there's further pushes on the original development branch, we can _navigate to the mirror repo directory_, and sync to the mirror repo by executing these commands:
 
    ```bash
    git fetch origin <issue_branch_name>
