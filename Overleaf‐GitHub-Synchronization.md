@@ -22,7 +22,7 @@ When there is an issue that requires to make edits on Overleaf, the approach is 
 5. Repeat step 3 and 4 when there is demand for edit. Merge the development branch to the main branch and delete the mirror repository as well as the (mirror) Overleaf project after you close that issue.
 
 
-### Collaboration
+#### Collaboration
 
 To collaborate with your collaborators, you only need to share the Overleaf project. By sharing with your collaborators, they can commit changes to the document in real-time(more details are provided in [Step 3](https://github.com/ShiqiYang2022/template/wiki/Overleaf%E2%80%90GitHub-Synchronization#3-pull-the-master-branch-of-the-new-mirror-repository-into-overleaf-make-edits-and-push-back) below), without needing permissions for the associated mirror repository on GitHub. 
 
