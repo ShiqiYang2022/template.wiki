@@ -121,7 +121,7 @@ Go to your_repository -> Actions -> set up a workflow yourself/New workflow, and
 
 [Sync_to_mirror.txt](https://github.com/ShiqiYang2022/template/files/12822950/Sync_to_mirror.txt)
 
-After adding that workflow, you _must pull the update_ from `master` to your development branch in order to add `.github/workflows/Sync_to_mirror.yml` file into the development branch.
+After adding that workflow, you _must pull the update_ from `master` to your development branch in order to add `.github/workflows/Sync_to_mirror.yml` file.
 
 **3. Automate Step 4: Merge the main branch of the mirror repository back to the development branch**
 
