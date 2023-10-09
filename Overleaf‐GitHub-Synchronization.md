@@ -60,6 +60,11 @@ Once you've filled in the necessary details, click the "Create repository" butto
    ```bash
    git push <remote_repo_name> <issue_branch_name>
    ```
+* If there's further pushes on the original development branch, we can sync to the mirror repo by executing these commands:
+
+   ```bash
+   Code need to be added.
+   ```
 
 **3. Pull the master branch of the new mirror repository into overleaf, make edits and push back**
 
