@@ -1,6 +1,13 @@
 This guide outlines a streamlined process for synchronizing the GitHub development(issue) branch with Overleaf, allowing you to collaborate on `.tex` documents. 
 
-### Approach
+### Approach 1: Manual Upload Option
+
+1. User imports the relevant `/paper_slides/` directory to Overleaf manually (using New Project -> Upload Project), creating a mirror project.
+2. Users collaborates on editing, and make sure to keep other inputs(tables, figures) of `/paper_slides/` updated in real-time with the development branch.
+3. When ready to commit, User exports the content from Overleaf to the local clone of the development branch manually (using Download -> Source), replace the files in original `/paper_slides/code` directory, and then commits.
+
+
+### Approach 2: Mirror Repository Option
 
 When there is an issue that requires to make edits on Overleaf, the approach is as follows:
 
@@ -19,7 +26,7 @@ When there is an issue that requires to make edits on Overleaf, the approach is 
 
 To collaborate with your collaborators, you only need to share the Overleaf project. By sharing with your collaborators, they can commit changes to the document in real-time(more details are provided in [Step 3](https://github.com/ShiqiYang2022/template/wiki/Overleaf%E2%80%90GitHub-Synchronization#3-pull-the-master-branch-of-the-new-mirror-repository-into-overleaf-make-edits-and-push-back) below), without needing permissions for the associated mirror repository on GitHub. 
 
-### Step-by-Step Instructions
+#### Step-by-Step Instructions
 
 **1. Create a new private repository**
 
@@ -88,11 +95,11 @@ Switch back to the development branch of the original repository.
    git push origin <issue_branch_name>
    ```
 
-### Automation
+#### Automation
 
 We can use GitHub Actions workflow automates syncing between a development branch and a mirror repository([Step 2](https://github.com/ShiqiYang2022/template/wiki/Overleaf%E2%80%90GitHub-Synchronization-Guide#2-clone-the-development-branch-to-the-new-mirror-repository) and [Step 4](https://github.com/ShiqiYang2022/template/wiki/Overleaf%E2%80%90GitHub-Synchronization-Guide#4-merge-the-master-branch-in-the-mirror-repository-back-to-the-development-branch) above). It triggers on pushes to specified branches, copies changes to the mirror repository, and also triggers on push on the mirror repo to merges changes back into the original dev branch. This ensures both repositories stay in sync, simplifying the syncronization process. 
 
-#### Setup
+##### Setup
 
 **Please strictly follow the instructions below.**
 
