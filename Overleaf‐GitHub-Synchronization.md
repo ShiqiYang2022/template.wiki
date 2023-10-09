@@ -67,7 +67,7 @@ Once you've filled in the necessary details, click the "Create repository" butto
    git fetch origin <issue_branch_name>
    git remote add origin_<issue_id> https://github.com/<your_username>/<project_name>
    git fetch origin_<issue_id>
-   git checkout -b origin_<issue_id> <remote_repo_name>/<issue_branch_name>
+   git checkout -b origin_<issue_id> origin_<issue_id>/<issue_branch_name>
    git checkout <issue_branch_name>
    git merge origin_<issue_id>
    git push origin <issue_branch_name>
