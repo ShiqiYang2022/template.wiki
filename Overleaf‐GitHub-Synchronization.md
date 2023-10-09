@@ -85,7 +85,7 @@ Create a new local branch named `temp_<issue_id>` that will temporarily hold the
    ```bash
    git checkout -b temp_<issue_id> <remote_repo_name>/<issue_branch_name>
    ```
-* Merge the changes into the development branch and push it to github:  
+* Merge the changes into the development branch and push it to github.  
 Switch back to the development branch of the original repository.
    ```bash
    git checkout <issue_branch_name>
