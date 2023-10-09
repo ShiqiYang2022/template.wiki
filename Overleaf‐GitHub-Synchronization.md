@@ -2,13 +2,18 @@ This guide outlines a streamlined process for synchronizing the GitHub developme
 
 ### Approach 1: Manual Upload Option
 
+#### Workflow
 1. User imports the relevant `/paper_slides/` directory to Overleaf manually (using New Project -> Upload Project), creating a mirror project.
 2. Users collaborates on editing, and make sure to keep other inputs(tables, figures) of `/paper_slides/` updated in real-time with the development branch.
 3. When ready to commit, User exports the content from Overleaf to the local clone of the development branch manually (using Download -> Source), replace the files in original `/paper_slides/code` directory, and then commits.
 
+#### Notice
+
 Manual upload option has its strength of simplicity and being easy to understand and implement; with the trade-off in drawbacks including hindered change tracking, loss of attribution, complexity in uploading procedures, and the risk of accidental errors. Details can be referred [here](https://github.com/gentzkow/template/issues/84#:~:text=Let%20me%20analyze%20in%20detail%20about%20its%20pros%20and%20cons%20compared%20to%20the%20proposal%20we%20suggested%20previously%3A). We provide another option of creating an mirror repository below.
 
 ### Approach 2: Mirror Repository Option
+
+#### Workflow
 
 1. Create a new, **blank** private repository on your own github account, and name it as `<project_name>_<issue_branch_name>_sync`. 
 
@@ -131,7 +136,7 @@ Go to repository -> Actions -> set up a workflow yourself/New workflow, and past
 
 [Sync_back_dev_branch.txt](https://github.com/ShiqiYang2022/template/files/12822956/Sync_back_dev_branch.txt)
 
-**Notice**
+#### Notice
 
 We currently get both "success"/"failed" messages for the Actions even if it is working as expected. You can change the settings to mute the notification of Github Action [here](https://github.com/settings/notifications) in System -> Actions.
 
