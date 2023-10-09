@@ -119,7 +119,7 @@ We can use GitHub Actions workflow automates syncing between a development branc
 
 **Please strictly follow the instructions below.**
 
-Before you setup Github Action, please make sure the mirror repository is not a blank repo(that means you cannot use Automation in your first synchronization, to do your first synchronization, see [here](https://github.com/ShiqiYang2022/template/wiki/Overleaf%E2%80%90GitHub-Synchronization#step-by-step-instructions)).
+Before you setup Github Action, please make sure the mirror repository is not a blank repo(that means you cannot use Automation in your first synchronization, to do your first original -> mirror synchronization, see [here](https://github.com/ShiqiYang2022/template/wiki/Overleaf%E2%80%90GitHub-Synchronization#step-by-step-instructions)).
 
 **1. Setup GitHub Actions Secrets**
 
