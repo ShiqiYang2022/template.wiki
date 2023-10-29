@@ -54,7 +54,7 @@ Once you've filled in the necessary details, click the "Create repository" butto
    ```
 * Add `<project_name>_<issue_branch_name>_sync` as a new remote repository in local repository:  
    ```bash
-   git remote add <remote_repo_name> https://github.com/<your_username>/<project_name>_<issue_branch_name>_sync
+   git remote add <remote_repo_name> git@github.com:<your_username>/<project_name>_<issue_branch_name>_sync
    ```
 * Push the branch to the remote repo `<project_name>_<issue_branch_name>_sync`:
    ```bash
@@ -65,7 +65,7 @@ Once you've filled in the necessary details, click the "Create repository" butto
 
    ```bash
    git fetch origin <issue_branch_name>
-   git remote add origin_<issue_id> https://github.com/<your_username>/<project_name>
+   git remote add origin_<issue_id> git@github.com:<your_username>/<project_name>
    git fetch origin_<issue_id>
    git checkout -b origin_<issue_id> origin_<issue_id>/<issue_branch_name>
    git checkout <issue_branch_name>
