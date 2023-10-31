@@ -1,7 +1,5 @@
 This guide outlines a streamlined process for synchronizing the GitHub development(issue) branch with Overleaf, allowing you to collaborate on `.tex` documents. When there is an issue that requires to make edits on Overleaf, the approach is as follows:
 
-### Approach 1: Manual Upload Option
-
 #### Workflow
 1. User imports the relevant `/paper_slides/` directory to Overleaf manually (using New Project -> Upload Project), creating a mirror project.
 2. Users collaborates on editing, and make sure to keep other inputs(tables, figures) of `/paper_slides/` updated in real-time with the development branch.
