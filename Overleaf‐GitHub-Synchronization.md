@@ -20,8 +20,9 @@ Overleaf uses the latest version of TexLive to compile, and we can always shift 
 
 #### Alternative workflow
 
-The option proposed requires user to upload inputs every time, and has its strength of simplicity and being easy to understand and implement; with the trade-off in drawbacks including hindered change tracking, loss of attribution, complexity in uploading procedures, and the risk of accidental errors. Details can be referred [here](https://github.com/gentzkow/template/issues/84#:~:text=Let%20me%20analyze%20in%20detail%20about%20its%20pros%20and%20cons%20compared%20to%20the%20proposal%20we%20suggested%20previously%3A).
+The option proposed has some drawbacks referred [here](https://github.com/gentzkow/template/issues/84#:~:text=Let%20me%20analyze%20in%20detail%20about%20its%20pros%20and%20cons%20compared%20to%20the%20proposal%20we%20suggested%20previously%3A). If we expect the scope of issue is big and last for long time, this manual options require to upload inputs every time when there's new commit, and is vulnerable to potential failure points. 
 
-If we expect the scope of issue is big and last for long time, this manual options require to upload inputs every time when there's new commit, and is vulnerable to potential failure points. We recommend an alternative workflow using a mirror repository with automation, and details can be referred in the attached PDF.
+We recommend an alternative workflow using a mirror repository with automation, details can be referred in the attached PDF. This workflow requires a relative high fixed cost of setting up, and is not suggested to be a standard workflow for all issues.
 
 [mirror-repo-workflow.pdf](https://github.com/ShiqiYang2022/template/files/13221958/mirror-repo-workflow.pdf)
+
