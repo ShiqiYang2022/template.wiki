@@ -9,7 +9,7 @@ This guide outlines a streamlined process for synchronizing the GitHub developme
 
 Manual upload option has its strength of simplicity and being easy to understand and implement; with the trade-off in drawbacks including hindered change tracking, loss of attribution, complexity in uploading procedures, and the risk of accidental errors. Details can be referred [here](https://github.com/gentzkow/template/issues/84#:~:text=Let%20me%20analyze%20in%20detail%20about%20its%20pros%20and%20cons%20compared%20to%20the%20proposal%20we%20suggested%20previously%3A). We provide another option of creating an mirror repository below.
 
-### Manage difference between Overleaf compile and local Tex compile
+#### Manage difference between Overleaf compile and local Tex compile
 
 Overleaf uses the latest version of TexLive to compile, and we can always shift to old TexLive versions. For details please refer to the official blog [here](https://www.overleaf.com/blog/new-feature-select-your-tex-live-compiler-version#How-decide). Lab-members need to set the TexLive version in local end consistent with the version in Overleaf to avoid seeing difference between the outputs. If in some projects, collaborators use a different TeX distribution (e.g., MiKTeX), to trying avoid compile failure, we should use the packages that only are part of the standard TeX distribution and specify old package versions in those projects.
 
