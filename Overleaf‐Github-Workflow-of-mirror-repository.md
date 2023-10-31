@@ -137,3 +137,15 @@ Go to repository -> Actions -> set up a workflow yourself/New workflow, and past
 
 We currently get both "success"/"failed" messages for the Actions even if it is working as expected. You can change the settings to mute the notification of Github Action [here](https://github.com/settings/notifications) in System -> Actions.
 
+
+#### Known limitations for Overleaf Git system
+
+- Symlinks: The Overleaf Git system does not handle Symlinks. A symlink can be pushed into an Overleaf project, but will be converted to a regular file, and will over-write the local symlink the next time the project is pulled.
+
+- File Permissions: The Overleaf Git system does not preserve execute permissions. When working with GitHub sync, if any files with the execute bit in GitHub are synced to Overleaf, an automatic commit is triggered by Overleaf to reset the file permissions.
+
+- Git LFS: Overleaf projects do not support Git Large File Storage.
+
+- Connecting an existing project to an existing repository: It is not possible to synchronize an existing Overleaf project with an existing Github repository. That's the reason why we need to create a blank project initially.
+
+- Authorship of pushes to GitHub: The only Github user that Overleaf is aware of is the user who's GitHub account is linked to the Overleaf account and owns that project. All commits are made using a GitHub API which explicitly makes those commits using that users's identity. So all commits will show in the GitHub Git history as coming from the linked user.
