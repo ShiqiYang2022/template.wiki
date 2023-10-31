@@ -1,5 +1,3 @@
-### Approach 2: Mirror Repository Option
-
 #### Workflow
 
 1. Create a new, **blank** private repository on your own github account, and name it as `<project_name>_<issue_branch_name>_sync`(eg. `template_issue2_chipsplot_sync` ). 
