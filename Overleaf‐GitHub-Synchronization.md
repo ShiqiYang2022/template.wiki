@@ -22,7 +22,7 @@ Overleaf uses the latest version of TexLive to compile, and we can always shift 
 
 The option proposed has some drawbacks referred [here](https://github.com/gentzkow/template/issues/84#:~:text=Let%20me%20analyze%20in%20detail%20about%20its%20pros%20and%20cons%20compared%20to%20the%20proposal%20we%20suggested%20previously%3A). If we expect the scope of issue is big and last for long time, this manual options require to upload inputs every time when there's new commit, and is vulnerable to potential failure points. 
 
-We recommend an alternative workflow using a mirror repository with automation, details can be referred in the attached PDF. This workflow requires a relative high fixed cost of setting up, and is not suggested to be a standard workflow for all issues.
+We recommend an alternative workflow using a mirror repository with automation, this provide a solution of directly sync overleaf to github issue branches without manual steps. Details can be referred in the attached PDF. This workflow requires a relative high fixed cost of setting up, and is not suggested to be a standard workflow for all issues.
 
 [mirror-repo-workflow.pdf](https://github.com/ShiqiYang2022/template/files/13221958/mirror-repo-workflow.pdf)
 
